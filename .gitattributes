@@ -1,0 +1,3 @@
+# Preserve exact LF line endings and binary bytes across all platforms
+# so verified map package checksums never drift on checkout.
+* -text
